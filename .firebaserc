@@ -1,5 +1,6 @@
 {
   "projects": {
-    "hazels-creation": "hazels-creation"
+    "hazels-creation": "hazels-creation",
+    "default": "hazels-creation-1b0a1"
   }
 }

@@ -9,11 +9,12 @@
                     <div class="card-body p-0 pt-3">
                         <h5 class="card-title">{{item.productName}}</h5>
                         <h6 class="card-title">{{item.productType}}</h6>
-                        <h6 *ngIf="!item.soldOut" class="card-title">
+                        <h6 *ngIf="!item.soldOut && !item.arrivingSoon" class="card-title">
                             <span [ngClass]="item.afterDiscountPrice > 0 ? 'strikeThrough': 'priceText'">{{item.price | currency:'INR'}}</span>
                             <span class="priceText" *ngIf="item.afterDiscountPrice > 0">{{item.afterDiscountPrice | currency:'INR'}}</span>
                         </h6>
                         <h6 *ngIf="item.soldOut" class="card-title soldOutText"> Sold Out </h6>
+                        <h6 *ngIf="!item.soldOut && item.arrivingSoon" class="card-title soldOutText"> Arriving Soon </h6>
                         <button class="btn w-100" routerLink="product/{{item.id}}">View Product</button>
                     </div>
                 </div>
@@ -21,7 +22,7 @@
         </div>
         <!-- Pagination -->
         <div id="paginationContainer">
-            <jw-pagination id="pagination" [pageSize]="8" [items]="allProductsData" (changePage)="onChangePage($event)"></jw-pagination>
+            <jw-pagination id="pagination" [pageSize]="16" [items]="allProductsData" (changePage)="onChangePage($event)"></jw-pagination>
         </div>
     </div>
 </div>

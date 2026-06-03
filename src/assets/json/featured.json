@@ -8,7 +8,8 @@
     "category": "canvas,wallhanging",
     "price": 699,
     "afterDiscountPrice": 399,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 2,
     "productName": "Embroidered Couple Hoop Art",
@@ -19,7 +20,8 @@
     "category": "hoopart,wallhanging",
     "price": 1300,
     "afterDiscountPrice": 1100,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 3,
     "productName": "Moon And Birds Key Chain Holder",
@@ -30,7 +32,8 @@
     "category": "canvas,keyholder",
     "price": 550,
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 4,
     "productName": "Warli Art",
@@ -41,7 +44,8 @@
     "category": "canvas",
     "price": 499,
     "afterDiscountPrice": 399,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 5,
     "productName": "Warli Art",
@@ -52,7 +56,8 @@
     "price": 499,
     "specifications": "*Canvas Size: 5*7, *Colors: Chalk paints (matt finish), *Colors shade: brown, *Shipping extra",
     "afterDiscountPrice": 399,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 6,
     "productName": "Warli Art",
@@ -63,7 +68,8 @@
     "category": "canvas",
     "price": 499,
     "afterDiscountPrice": 399,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 7,
     "productName": "Warli Art",
@@ -74,7 +80,8 @@
     "category": "canvas,wallhanging",
     "price": 1499,
     "afterDiscountPrice": 1299,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 8,
     "productName": "Bird On Yellow Wall Hanging",
@@ -85,7 +92,8 @@
     "price": 475,
     "specifications": "*Canvas size: 8*10, *Ball chain - Golden, *Product is varnished, *Shipping is extra",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 9,
     "productName": "Clay Ganesha Popsicle",
@@ -96,7 +104,8 @@
     "price": 375,
     "specifications": "*Painted Popsicle base: 6' Approx, *Thick decorative rope, *Clay decoratives on sides, *Quality guranteed 100%, *Shipping extra",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 10,
     "productName": "Clay Ganesha Desk Canvas",
@@ -107,7 +116,8 @@
     "price": 375,
     "specifications": "Canvas size: 5*7, *Material used: Clay, *Cotton pipping thread towards both ends, *Product is varnished, *Shipping is extra",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 11,
     "productName": "Warli Art",
@@ -118,7 +128,8 @@
     "category": "canvas",
     "price": 499,
     "afterDiscountPrice": 399,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 12,
     "productName": "Peacock Wall Hanging",
@@ -129,7 +140,8 @@
     "price": 375,
     "specifications": "Canvas size: 4*4, *🔺 And 🟧 shaped kundans, *High quality black and lighter shade of golden beads, *Golden bells, *Golden and black tree with embellishments, *Product is varnished, *Shipping extra",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 13,
     "productName": "Meditating Buddha Wall Hanging",
@@ -140,7 +152,8 @@
     "category": "canvas,wallhanging",
     "price": 699,
     "afterDiscountPrice": 399,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 14,
     "productName": "Beautiful Abstract Painting",
@@ -151,7 +164,8 @@
     "price": 699,
     "specifications": "*Stretched canvas size: 10*12, *Quality guaranteed 💯, *Product is varnished, *Product is laminated & framed, *Shipping🛳️ extra",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 15,
     "productName": "WildLife Sunset",
@@ -162,7 +176,8 @@
     "price": 750,
     "specifications": "*Canvas size: 9*12, *Product is varnished, *Moonsoon Offer. Grab it before the stock ends, *Quality guaranteed, *Shipping is extra",
     "afterDiscountPrice": 350,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 16,
     "productName": "Brick Key Chain Holder",
@@ -173,7 +188,8 @@
     "price": 450,
     "specifications": "*Mdf size: 8*5, thickness: 8 mm, *Decorative bottles with🌸🌺🌻🌹, *The product is varnished, *Extra shipping",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 17,
     "productName": "Krishna 3D Wall Hanging",
@@ -184,7 +200,8 @@
     "price": 250,
     "specifications": "*Canvas size: 4*4, *Embellished with different types of Kundans, beads and bells, *Quality guaranteed 💯, *Shipping extra",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 18,
     "productName": "Live The Life You Love",
@@ -195,7 +212,8 @@
     "price": 399,
     "specifications": "*Stretched canvas size: 9*12, *Quality guaranteed 💯, *Product is varnished, *Shipping extra",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 19,
     "productName": "Traditional Indian Women",
@@ -206,18 +224,8 @@
     "price": 699,
     "specifications": "*Canvas size: 5*7, *Embellished with stones to enhance the beauty and to add the element of elegance to your 🏡, *Easel stand available at an extra cost of 💯, *Product is varnished, *Shipping🛳️ extra",
     "afterDiscountPrice": 550,
-    "soldOut": false
-},{
-    "id": 20,
-    "productName": "Birds & Tree Wall Hanging",
-    "productImg": "birdsTreeWallHanging",
-    "productType": "Home Decor",
-    "productDesc": "This small yet cute birds and tree wall hanging is just a value add for any nook & corner of your house🏡. When mind in filled with the thoughts of giving a makeover🙂 to your 🏚️ but budget and 🏠space act like hurdles😞 in the thoughts then these type cuties are definitely going to serve the purpose.👌🏻👌🏻",
-    "category": "wallhanging",
-    "price": 375,
-    "specifications": "*Canvas Size: 4*4, *Black base colour and golden colour tree, *Burfi shaped mirrors, *High quality Beads (Black, White & Red colous), *Three wooden birds at the bottom, *Silver ball chain on the edges to give a perfect finishing to the product.✌🏻, *Quality guranteed 100%, *Shipping extra",
-    "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 21,
     "productName": "Kids Rainbow Bunting",
@@ -228,7 +236,8 @@
     "price": 800,
     "specifications": "*Bunting size: 13 inch approx, *Name Alphabets stiched and are decorated with golden dust and mirrors, *Two beautiful metal charms🤩 in the threads connecting clouds and name🙂, *Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 22,
     "productName": "Giant Memory Ring",
@@ -239,7 +248,8 @@
     "price": 1050,
     "specifications": "*Ring size: 14, *20-22 photos🤰🏻🤱🏼👨‍👩‍👧👨‍👩‍👦, *Glittery vibrant background of every pic with detailed cutting of pics💕💕, *Attractive colors of beads/pearls🔹🔸, *Feathers to increase the wow factor of product, *Ring is covered with thread 🧶🧵 and decorated with beautiful handmade flowers. 💐🌺🌸🌹, Video for this can be sent via email or WhatsApp, *Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 23,
     "productName": "Donut kids bunting",
@@ -250,7 +260,8 @@
     "price": 650,
     "specifications": "Bunting size - 10-11 inch approx, Material - Indian felt, Other embellishments like stones, foam flowers- butterfly & colourful banner are just increasing the beauty of this cute bunting., Video for this can be sent via email or WhatsApp., Quality guaranteed 💯.",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 24,
     "productName": "Clay fruit bowls🍉🍉🍊🍊🍋",
@@ -261,7 +272,8 @@
     "price": 500,
     "specifications": "*Handpainted keeping in mind every possible perfection, Product is varnished, Quality guaranteed 💯, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 25,
     "productName": "Babul",
@@ -272,7 +284,8 @@
     "price": 3000,
     "specifications": "*Stretched Canvas Size - 24*36, Totally handwritten, Product is varnished, Quality guaranteed 💯, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 26,
     "productName": "Shine like a star",
@@ -283,7 +296,8 @@
     "price": 250,
     "specifications": "*Canvas Size:5*7, *Stars ⭐are made up of clay, *Big size rhinestones on border edges, *Thick thread on borders, Product is varnished, Quality guaranteed 💯🤝🏻, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 27,
     "productName": "Popsicle Stick Organizer",
@@ -294,7 +308,8 @@
     "price": 250,
     "specifications": "Quality guaranteed 💯🤝🏻, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 28,
     "productName": "Decoupage Home Key Holder🏡",
@@ -305,7 +320,8 @@
     "price": 400,
     "specifications": "*Home mdf key holder size:10.75*4', *Thickness: 6mm, *Decoupage art is done on the base🎨, *5 key holding hooks, *Rhinestones to enhance the beauty, Quality guaranteed 💯🤝🏻, Product is varnished, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 29,
     "productName": "Home Sweet Home",
@@ -316,7 +332,8 @@
     "price": 300,
     "specifications": "*Popsicle sticks painted, *Rhinestone chain, Quality guaranteed 💯, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 250,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 30,
     "productName": "Best Is Yet To Come",
@@ -327,7 +344,8 @@
     "price": 399,
     "specifications": "*Canvas size: 10*12, *Calligraphy, Product is varnished, Quality guaranteed 💯, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 31,
     "productName": "Unicorn🦄 & Rainbow🌈 Kids Bunting",
@@ -338,7 +356,8 @@
     "price": 750,
     "specifications": "*Bunting size: 9' (approx), *Rain drops are sewed with beads detailing, *Cotton clouds, *Comes with two hangings(one short, one long), *Ready to hang product, Quality guaranteed 💯, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 32,
     "productName": "🙏Jai Jagannath Parmeshwara🙏🏼",
@@ -349,7 +368,8 @@
     "price": 450,
     "specifications": "*Canvas Size: 10*10, *Acrylic colours used, Product is varnished, Quality guaranteed 💯, Shipping extra 🛳️🛳️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 33,
     "productName": "Solar System Kids Bunting👦🧒",
@@ -360,7 +380,8 @@
     "price": 950,
     "specifications": "*15 felt items, *Thick and sturdy name banner, *Sufficient jute rope for hanging, *Glitter sheet cuttings for name and birth date., Quality guaranteed 💯, Shipping extra 🛳️🛳️., Can be customised as per any requirement.",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 34,
     "productName": "Sunset Being Enjoyed",
@@ -371,7 +392,8 @@
     "price": 299,
     "specifications": "*Canvas Size: 10*12, *Acrylic colours used., *Quality guaranteed 💯🤝🏻, Product is varnished., 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 35,
     "productName": "🥰 Love is forever 🥰",
@@ -382,18 +404,8 @@
     "price": 200,
     "specifications": "*Bottle size: 16 Cms, *Beautiful heart tree, *Cute couple 👫🏻, *Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
-},{
-    "id": 36,
-    "productName": "Home Decor Bottles(Pack of 3)",
-    "productImg": "homeDecorBottles",
-    "productType": "Bottle Art",
-    "productDesc": "Placing beautiful bottles🍶 in different areas of your🏡 will represent your aesthetic thoughts 😇.",
-    "category": "addons",
-    "price": 299,
-    "specifications": "*Bottle size: 15 cms, *Material used: Embroidery Cotton threads🧵, *Embellishments: *Mirrors *Butterfly *lace., Single pieces also available., *Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
-    "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": true
 },{
     "id": 37,
     "productName": "Unique Flower Wall Hanging",
@@ -404,7 +416,8 @@
     "price": 850,
     "specifications": "Rings: 6' & 10', High quality sugar covering the rings, Two bunches of high quality different varieties of flowers💐🌹🌺🌸🌼🌻., Fairy lights🧚‍♂️ to increase the beauty of the piece in dark🌑., Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 38,
     "productName": "Goddess Durga",
@@ -415,7 +428,8 @@
     "price": 300,
     "specifications": "Canvas Size : 8*10, Product is varnished, Acrylic Colors used, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 39,
     "productName": "Lord Ganesha",
@@ -426,7 +440,8 @@
     "price": 300,
     "specifications": "Canvas Size : 8*8 (Stretched), Product is varnished, Acrylic Colors used, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 40,
     "productName": "Butterfly and Lamp Art",
@@ -437,7 +452,8 @@
     "price": 599,
     "specifications": "Canvas Size : 10*10 (Stretched), Product is varnished, Acrylic Colors used, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 41,
     "productName": "Beautiful Butterfly",
@@ -448,7 +464,8 @@
     "price": 350,
     "specifications": "Canvas Size : 10*10 (Stretched), Product is varnished, Acrylic Colors used, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 42,
     "productName": "Beautiful Coasters",
@@ -459,18 +476,8 @@
     "price": 125,
     "specifications": "Coaster size (Canvas/Mdf): 4*4, Same/Different designs available, More options available, Product is varnished, Acrylic Colors used, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
-},{
-    "id": 43,
-    "productName": "Modern art, wall hangings🖼️👩‍🎨🎨",
-    "productImg": "modernArt",
-    "productType": "Add On",
-    "productDesc": "These eye-catching wall frames are prepared with a blend of traditional and modern art to perfectly fit in for the purpose of gifting, homedecor, workstation decor etc.",
-    "category": "addons,wallhanging",
-    "price": 220,
-    "specifications": "*Combo of 3 ready to hang frames(Rs 660/-), *High quality digital prints, *Use of decorative stones, flowers, wooden alphabets, *Ready to hang product, Single pieces also available, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
-    "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 44,
     "productName": "Color up your life 🎨",
@@ -481,7 +488,8 @@
     "price": 250,
     "specifications": "*Canvas Size: 8*8, *Colourful Popsicle, Product is varnished and ready hang, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 45,
     "productName": "Ganesha Toran/Wall Hanging",
@@ -492,7 +500,8 @@
     "price": 180,
     "specifications": "*Hanging length: 25' approx, *Wooden Ganesha length- 4' approx, *Wooden beads and Bell embellishments📿, *🕉️ wooden beds - 6, *Small golden bells on top🔔🔔, Ready to hang product, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 46,
     "productName": "Nature's beauty at night🏞️🌊",
@@ -503,7 +512,8 @@
     "price": 299,
     "specifications": "*Stretched Canvas Size : 8*8, *White & Black Acrylic colors used, Product is varnished, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 47,
     "productName": "Sea shells🐚 and jute rope bottle",
@@ -514,18 +524,8 @@
     "price": 300,
     "specifications": "Bottle Size: 28 cms, Ready to place product, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
     "afterDiscountPrice": 0,
-    "soldOut": false
-},{
-    "id": 48,
-    "productName": "Butterfly and beads bottle",
-    "productImg": "butterflyBeadsBottle",
-    "productType": "Bottle Art",
-    "productDesc": "Decorative bottles are so trending and in demand these days to decorate 🏚️. Book this beautiful red textured bottle for your 🏠.",
-    "category": "addons",
-    "price": 180,
-    "specifications": "*Bottle size: 16 cms, *Golden matt wax used to highlight the texture pattern, *Two matt golden beads increasing the beauty, Product is varnished, *Wooden butterfly, Quality guaranteed 💯🤝🏻, 🛥️ Shipping extra 🛥️",
-    "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 49,
     "productName": "The Serenity🌤️☀️🌊🌞",
@@ -536,18 +536,8 @@
     "price": 350,
     "specifications": "*Canvas Size: 6*6, *Acrylic colours used, Product is varnished, Single piece available book fast, Assured surprise gift with every order, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
-},{
-    "id": 50,
-    "productName": "Flourish & Conquer",
-    "productImg": "FlourishConquer",
-    "productType": "Add On",
-    "productDesc": "A positive thought wall hanging helps us in different ways 💕💕",
-    "category": "addons,wallhanging",
-    "price": 275,
-    "specifications": "*Mdf base size: 20*20 cms (approx), *Embellished with jute rope, mirrors and flowers, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
-    "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 51,
     "productName": "Dot Art Ganesha Wall Hanging",
@@ -558,7 +548,8 @@
     "price": 750,
     "specifications": "*Mdf base size: 4*4(each), *Acrylic colours used, *Wooden beads enhancing beauty of hanging, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 52,
     "productName": "Dot Art Ganesha Wall Hanging",
@@ -569,7 +560,8 @@
     "price": 780,
     "specifications": "*Mdf base size: 5*5(each), *Acrylic colours used, *Wooden beads enhancing beauty of hanging, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 53,
     "productName": "Multi Utility Stand",
@@ -580,7 +572,8 @@
     "price": 300,
     "specifications": "Mdf base stand size: 3*3*4, thickness- 8mm, *Mosiac art, *Decoupage with name, *Textured art, *Dabbing technique, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 54,
     "productName": "Tulip Wall Hanging",
@@ -588,21 +581,11 @@
     "productType": "Home Decor",
     "productDesc": "Nature🌅🌷🦋 is always close to our lives and hearts and it's really heartwarming to have some beauties of nature in and around the house. 🏠",
     "category": "clay,canvas,wallhanging",
-    "price": 320,
+    "price": 420,
     "specifications": "*Canvas Size: 8*10, *Tulips🌷 are made up of clay, *Acrylic colours used, *Wooden butterflies 🦋, *Ball chain on borders, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
-},{
-    "id": 55,
-    "productName": "Customised Big Name Plate",
-    "productImg": "bigNamePlate",
-    "productType": "Home Decor",
-    "productDesc": "Handmade name plates available in desired colour combination to enhance the beauty of your 🏠.",
-    "category": "addons,wallhanging",
-    "price": 1200,
-    "specifications": "*High quality Mdf circle sizes: 4'| 6'| 8', *Thickness: 6mm, *Golden acrylic name cutouts, *Texture paste, *Handmade flowers, *Butterflies, Ganesha and big size good quality beads, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
-    "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 56,
     "productName": "Maa Durga Desk Canvas",
@@ -613,7 +596,8 @@
     "price": 299,
     "specifications": "Canvas size: 6*6, *Acrylic colours used, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯, Essel stand comes with an extra cost",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 57,
     "productName": "Living Close To Nature",
@@ -624,7 +608,8 @@
     "price": 250,
     "specifications": "*Canvas Size: 8*10, *Metallic colours used, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 58,
     "productName": "Roses",
@@ -635,7 +620,8 @@
     "price": 250,
     "specifications": "*Canvas Size: 8*8(stretched), *Acrylic colours used, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 59,
     "productName": "Promise Of A New Dawn",
@@ -646,7 +632,8 @@
     "price": 350,
     "specifications": "*Canvas Size: 8*10, *Acrylic colours used, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 },{
     "id": 60,
     "productName": "Mirror Ganesha Wall Hanging",
@@ -657,7 +644,8 @@
     "price": 275,
     "specifications": "*Mdf base size :4*4, *Textured base applied on mdf, *Mirrors and handmade flowers, *Beautiful Ganesha face, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 61,
     "productName": "Small Ganesha Wall Hanging",
@@ -668,7 +656,8 @@
     "price": 350,
     "specifications": "*Mdf base size: 4 inch, *Thickness: 5mm, *Metal Ganesha face cutout, *A sturdy piece with beads, *Available in 3 colors, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 62,
     "productName": "Betel Ganesha Wall Hanging",
@@ -679,7 +668,8 @@
     "price": 350,
     "specifications": "*High quality Ganesha face cutout, *Mdf base size : 4*4, *Acrylic colours used, *Ready to hang product, *Beautiful hangings at the bottom, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": true
+    "soldOut": true,
+    "arrivingSoon": false
 },{
     "id": 63,
     "productName": "Small Ganesha Wall Hanging",
@@ -690,7 +680,8 @@
     "price": 350,
     "specifications": "*Mdf base size: 4 inch, *Thickness: 5mm, *Metal Ganesha face cutout, *A sturdy piece with beads, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 }, {
     "id": 64,
     "productName": "🍓Chopping board Kitchen decor🍓",
@@ -701,7 +692,8 @@
     "price": 650,
     "specifications": "*Choping boardSize: 10*8,*Decoupage fruits, *Wooden cutlery, *Kundans to enhance beauty *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 }, {
     "id": 65,
     "productName": "Dot Art Om & Swastik Wall Hanging",
@@ -712,7 +704,8 @@
     "price": 750,
     "specifications": "*Mdf base size: 4*4(each), *Acrylic colours used, *Wooden beads & mirrors enhancing the beauty of hanging, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 }, {
     "id": 66,
     "productName": "Heart Shape Wall Hanging",
@@ -723,7 +716,8 @@
     "price": 275,
     "specifications": "*Mdf heart shape base size: 6' 2mm thickness, *Decoupage art, *Red colour half cut diamond pearls, *Love mdf cutout, *Chalk paint base with stripes pattern, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 }, {
     "id": 67,
     "productName": "Aesthetic Rope Wooden Planks",
@@ -734,7 +728,8 @@
     "price": 600,
     "specifications": "*High quality wooden planks: 3*12, *Chalk paints used, *Wooden embellishments (bird & Tree), *Can be customised with regards to colour and words, *Thick good quality rope, *Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": false
 }, {
     "id": 68,
     "productName": "Elegant Entrance Decor",
@@ -745,7 +740,8 @@
     "price": 540,
     "specifications": "*Round mdf base size: base size 10' | thickness 4mm | top layer 8' | thickness 2.5mm, *Beautiful handmade flowers bunch, *Wooden alphabets (welcome), *Center flowers are from transfer me sheet with crystal half cut diamonds, *Beads and feathers to enhance the beauty of this decor, *Chalk paints used, Ready to hang product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": false,
+    "arrivingSoon": true
 }, {
     "id": 69,
     "productName": "Enjoy The Ride Key Holder",
@@ -756,5 +752,6 @@
     "price": 480,
     "specifications": "*Jar shape mdf base size: 10*7' | *Thickness: 8 mm, *Embellishments: wooden cute small cycle with small golden diamond cutouts, *5 hooks to hang keys, *Jute flowers and beautiful leaves, *A cute little wooden bird, *Cotton ropes, *Black sugar beads, *Acrylic & chalk colours used, *Can be customised in any colour and text_💞🌈💬, Ready to use product, Product is varnished, 🛥️ Shipping extra 🛥️, Quality guaranteed 💯",
     "afterDiscountPrice": 0,
-    "soldOut": false
+    "soldOut": true,
+    "arrivingSoon": false
 }]
