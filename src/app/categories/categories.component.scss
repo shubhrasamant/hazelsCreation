@@ -1,34 +1,55 @@
 .productCategories {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 24px 8px;
+
     ul {
-        background-color: rgb(209 194 245 / 50%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        background-color: rgba(255, 252, 248, 0.86);
+        border: 1px solid rgba(91, 64, 51, 0.12);
+        border-radius: 8px;
+        box-shadow: 0 12px 30px rgba(52, 40, 34, 0.07);
         list-style-type: none;
-        padding: 0;
-        min-height: 50px;
+        padding: 10px;
+        min-height: 58px;
         text-align: center;
-        margin-top: 1rem;
+        margin: 0;
+
         li {
-            display: inline-block;
-            margin-left: 20px;
-            margin-right: 20px;
-            padding: 10px 0px;
-            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border-radius: 999px;
+            color: #5b4033;
+            margin: 0;
+            padding: 9px 15px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+
             &:hover {
-                color: #7a58cc;
+                background: #f6efe7;
+                color: #a04f3e;
                 cursor: pointer;
-                font-weight: 600;
             }
         }
+
         li.active {
-            color: #7a58cc !important;
+            background: #a04f3e;
+            color: white !important;
             cursor: default;
-            font-weight: 600;
+            box-shadow: 0 8px 20px rgba(160, 79, 62, 0.22);
         }
     }
 }
 
 .productCategories ul {
     list-style: none;
-    padding: 0;
+    padding: 10px;
     margin: 0;
   }
   
@@ -41,26 +62,49 @@
   .productCategories li.dropdown > ul.subMenu {
     position: absolute;
     left: 0;
-    top: 113%;
-    background-color: rgb(209 194 245);
+    top: calc(100% + 8px);
+    display: block;
+    background-color: #fffaf5;
+    border: 1px solid rgba(91, 64, 51, 0.12);
+    border-radius: 8px;
+    box-shadow: 0 18px 40px rgba(52, 40, 34, 0.16);
     z-index: 10;
-    min-width: 160px;
+    min-width: 180px;
   }
   
   .productCategories li.dropdown > ul.subMenu li {
-    padding: 8px 12px;
+    display: block;
+    margin: 4px 0;
+    padding: 10px 12px;
     white-space: nowrap;
     text-align: left;
     width: 100%;
-    color: black;
+    color: #5b4033;
   }
   
   .productCategories li.active {
     font-weight: bold;
-    color: #7a58cc;
+    color: white;
   }
 
   .productCategories li.dropdown > ul.subMenu li:hover {
     font-weight: bold;
-    color: #7a58cc;
+    color: #a04f3e;
   }
+
+@media (max-width: 576px) {
+    .productCategories {
+        padding: 14px 12px 6px;
+
+        ul {
+            justify-content: flex-start;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            padding: 8px;
+        }
+
+        li {
+            flex: 0 0 auto;
+        }
+    }
+}

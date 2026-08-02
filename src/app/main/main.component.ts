@@ -9,8 +9,19 @@ import { SharedService } from '../services/shared.service';
 })
 export class MainComponent implements OnInit {
   featuredData: any = [];
-  allProductsData: any;
+  allProductsData: any = [];
   singlePageProducts = [];
+  searchText = '';
+  selectedPriceFilter = 'all';
+  pageSize = 12;
+
+  priceFilters = [
+    { label: 'All prices', value: 'all' },
+    { label: 'Under Rs. 100', value: 'under100' },
+    { label: 'Rs. 100 - Rs. 499', value: '100to499' },
+    { label: 'Rs. 500 - Rs. 999', value: '500to999' },
+    { label: 'Rs. 1000+', value: '1000plus' }
+  ];
 
   constructor(
     private http: HttpClient,
@@ -25,36 +36,17 @@ export class MainComponent implements OnInit {
       this.featuredData = this.sortProducts(this.featuredData);
 
       this.allProductsData = this.featuredData;
-      this.singlePageProducts = this.allProductsData.slice(0, 9);
+      this.singlePageProducts = this.allProductsData.slice(0, this.pageSize);
 
       this.sharedService.setFeaturedProducts(this.featuredData);
     }, error => {
       console.log("Came in to error", error);
     });
-
-    this.sharedService.categorySubject.subscribe(category => {
-      if (category === 'featured') {
-        this.allProductsData = this.featuredData;
-      } else {
-        this.singlePageProducts = [];
-
-        this.allProductsData = this.featuredData.filter((item: any) => {
-          if (item.category.split(',').indexOf(category) !== -1) {
-            return item;
-          }
-        });
-
-        // Apply sorting after filtering also
-        this.allProductsData = this.sortProducts(this.allProductsData);
-      }
-
-      this.singlePageProducts = this.allProductsData.slice(0, 9);
-    });
   }
 
   // Sorting logic
   sortProducts(products: any[]) {
-    return products.sort((a, b) => {
+    return products.slice().sort((a, b) => {
       const getPriority = (item) => {
         // 1 = Normal products (show first)
         if (!item.soldOut && !item.arrivingSoon) return 1;
@@ -84,9 +76,61 @@ export class MainComponent implements OnInit {
     });
   }
 
+  onSearchChange(value: string) {
+    this.searchText = value;
+    this.applyFilters();
+  }
+
+  onPriceFilterChange(value: string) {
+    this.selectedPriceFilter = value;
+    this.applyFilters();
+  }
+
+  clearFilters() {
+    this.searchText = '';
+    this.selectedPriceFilter = 'all';
+    this.applyFilters();
+  }
+
+  applyFilters() {
+    const searchValue = this.searchText.trim().toLowerCase();
+
+    const filteredProducts = this.featuredData.filter((item: any) => {
+      const name = (item.productName || '').toLowerCase();
+      const description = (item.productDesc || '').toLowerCase();
+      const matchesSearch = !searchValue || name.indexOf(searchValue) !== -1 || description.indexOf(searchValue) !== -1;
+      const matchesPrice = this.isInSelectedPriceRange(item);
+
+      return matchesSearch && matchesPrice;
+    });
+
+    this.allProductsData = this.sortProducts(filteredProducts);
+    this.singlePageProducts = this.allProductsData.slice(0, this.pageSize);
+  }
+
+  isInSelectedPriceRange(item: any) {
+    const price = item.afterDiscountPrice > 0 ? item.afterDiscountPrice : item.price;
+
+    switch (this.selectedPriceFilter) {
+      case 'under100':
+        return price < 100;
+      case '100to499':
+        return price >= 100 && price <= 499;
+      case '500to999':
+        return price >= 500 && price <= 999;
+      case '1000plus':
+        return price >= 1000;
+      default:
+        return true;
+    }
+  }
+
   // On Change of Page
   onChangePage(pageOfItems: Array<any>) {
     this.singlePageProducts = pageOfItems;
-    window.scroll(0, 0);
+
+    if (this.allProductsData.length > this.pageSize) {
+      window.scroll(0, 0);
+    }
   }
 }

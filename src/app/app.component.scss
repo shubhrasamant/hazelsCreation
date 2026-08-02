@@ -1,10 +1,52 @@
-.scrollingText {
-    background-color: rgba(255, 0, 0, 0.8);
-    color: white;
-    width: 100%;
+.announcement {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+    justify-content: center;
+    padding: 10px 16px;
+    background: #f6efe7;
+    color: #5b4033;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-align: center;
+
+    span {
+        position: relative;
+    }
+
+    span + span::before {
+        content: "";
+        position: absolute;
+        left: -10px;
+        top: 50%;
+        width: 4px;
+        height: 4px;
+        border-radius: 50%;
+        background: #c46f55;
+        transform: translateY(-50%);
+    }
 }
+
 #container {
-    background: url("../assets/images/home2.png");
+    min-height: calc(100vh - 120px);
+    background:
+        linear-gradient(180deg, rgba(255, 250, 245, 0.94), rgba(246, 239, 231, 0.96)),
+        url("../assets/images/home2.png");
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: fixed;
+}
+
+#main {
+    padding-bottom: 34px;
+}
+
+@media (max-width: 576px) {
+    .announcement {
+        justify-content: flex-start;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        white-space: nowrap;
+    }
 }

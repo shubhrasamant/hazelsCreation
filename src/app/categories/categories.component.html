@@ -8,23 +8,23 @@
         </li>
         <li [ngClass]="dropdownOpen ? 'active dropdown' : 'dropdown'" (click)="toggleDropdown($event)">
             Pocket Friendly
-            <span class="dropdown-icon">{{ dropdownOpen ? '▲' : '▼' }}</span>
+            <span class="dropdown-icon">{{ dropdownOpen ? '⌃' : '⌄' }}</span>
             <ul class="subMenu" *ngIf="dropdownOpen">
               <li (click)="onClickCategory('under50')"
                   [ngClass]="selectedCategory === 'under50' ? 'active' : ''">
-                Under 50
+                Under Rs. 50
               </li>
               <li (click)="onClickCategory('under99')"
                   [ngClass]="selectedCategory === 'under99' ? 'active' : ''">
-                Under 99
+                Under Rs. 99
               </li>
               <li (click)="onClickCategory('under199')"
                   [ngClass]="selectedCategory === 'under199' ? 'active' : ''">
-                  Under 199
+                  Under Rs. 199
               </li>
               <li (click)="onClickCategory('under499')"
                   [ngClass]="selectedCategory === 'under499' ? 'active' : ''">
-                  Under 499
+                  Under Rs. 499
               </li>
             </ul>
           </li>

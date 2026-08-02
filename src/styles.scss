@@ -1,34 +1,65 @@
 /* You can add global styles to this file, and also import other style files */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
+    margin: 0;
+    background: #fffaf5;
+    color: #2c211d;
+    font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+    text-rendering: optimizeLegibility;
+
     .pagination {
         flex-wrap: wrap;
         justify-content: center;
         margin-bottom: 0px;
+
         li {
             cursor: pointer;
         }
     }
+
     .soldOutText {
-        color: red;
+        color: #b33a3a;
+        font-weight: 800;
     }
+
     .priceText, .page-link {
-        color: #7a58cc;
-        font-weight: 600;
+        color: #a04f3e;
+        font-weight: 800;
     }
+
     .page-item.active .page-link {
-        background-color: #7a58cc;
-        border-color: #7a58cc;
+        background-color: #a04f3e;
+        border-color: #a04f3e;
     }
+
     .page-link:hover {
-        background-color: #7a58cc;
-        border-color: #7a58cc;
+        background-color: #a04f3e;
+        border-color: #a04f3e;
         color: white;
     }
+
     .strikeThrough {
         text-decoration: line-through;
         padding-right: 10px;
-        opacity: 0.5;
+        color: #8c7a71;
     }
 }
+
+button,
+a,
+[role="button"] {
+    &:focus {
+        outline: 3px solid rgba(229, 182, 108, 0.58);
+        outline-offset: 3px;
+    }
+}
+
+img {
+    max-width: 100%;
+}
+
 /* Importing Bootstrap SCSS file. */
 @import '~bootstrap/scss/bootstrap';
