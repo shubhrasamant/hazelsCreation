@@ -35,10 +35,6 @@ https://hazels-creation.web.app/
 ## Product Categories
 
 #homedecor
-#under50
-#under99
-#under199
-#under499
 #festivedecor
 #bottleart
 
@@ -50,4 +46,3 @@ ng build --prod
 firebase use --add  : Give some alias project name - it will make ur project active
 
 firebase deploy
-

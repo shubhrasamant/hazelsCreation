@@ -1,4 +1,4 @@
-import { Component, HostListener, OnInit } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { SharedService } from '../services/shared.service';
 import { Router } from '@angular/router';
 
@@ -9,19 +9,6 @@ import { Router } from '@angular/router';
 })
 export class CategoriesComponent implements OnInit {
   selectedCategory: string = '';
-  dropdownOpen = false;
-
-  toggleDropdown(event: MouseEvent) {
-    event.stopPropagation(); // Prevent other click handlers
-    this.dropdownOpen = !this.dropdownOpen;
-  }
-
-  // Optional: close dropdown when clicking outside
-  @HostListener('document:click')
-  closeDropdown() {
-    this.dropdownOpen = false;
-  }
-
   constructor(private sharedService: SharedService, private route: Router) { }
 
   ngOnInit(): void {

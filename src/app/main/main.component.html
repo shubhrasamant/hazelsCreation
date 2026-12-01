@@ -23,24 +23,6 @@
 
     <!-- Show All Products Section -->
     <div class="shopLayout">
-        <aside class="filterPanel" aria-label="Product filters">
-            <div class="filterHeader">
-                <h2>Filter by price</h2>
-                <button type="button" (click)="clearFilters()" *ngIf="searchText || selectedPriceFilter !== 'all'">Clear</button>
-            </div>
-
-            <label class="priceOption" *ngFor="let filter of priceFilters">
-                <input
-                    type="radio"
-                    name="priceFilter"
-                    [value]="filter.value"
-                    [checked]="selectedPriceFilter === filter.value"
-                    (change)="onPriceFilterChange(filter.value)"
-                />
-                <span>{{filter.label}}</span>
-            </label>
-        </aside>
-
         <div class="productsContent">
             <div class="resultsBar">
                 <span>{{allProductsData.length}} products found</span>
@@ -48,7 +30,7 @@
 
             <div class="emptyState" *ngIf="allProductsData.length === 0">
                 <h2>No products found</h2>
-                <p>Try a different search or price range.</p>
+                <p>Try a different search.</p>
                 <button type="button" (click)="clearFilters()">Show all products</button>
             </div>
 
@@ -59,10 +41,6 @@
                         <div class="card-body p-0 pt-3">
                             <h5 class="card-title">{{item.productName}}</h5>
                             <h6 class="card-title">{{item.productType}}</h6>
-                            <h6 *ngIf="!item.soldOut && !item.arrivingSoon" class="card-title">
-                                <span [ngClass]="item.afterDiscountPrice > 0 ? 'strikeThrough': 'priceText'">{{item.price | currency:'INR'}}</span>
-                                <span class="priceText" *ngIf="item.afterDiscountPrice > 0">{{item.afterDiscountPrice | currency:'INR'}}</span>
-                            </h6>
                             <h6 *ngIf="item.soldOut" class="card-title soldOutText"> Sold Out </h6>
                             <h6 *ngIf="!item.soldOut && item.arrivingSoon" class="card-title soldOutText"> Arriving Soon </h6>
                             <button class="btn w-100" routerLink="product/{{item.id}}">View Product</button>

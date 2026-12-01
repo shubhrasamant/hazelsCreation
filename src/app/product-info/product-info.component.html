@@ -42,10 +42,6 @@
                 <button type="button" (click)="onClickOfBack()" id="backToProductLabel"><i class="fa fa-arrow-left mr-2" aria-hidden="true"></i>Back To Products</button>
                 <h3>{{selectedProduct[0].productName}}</h3>
                 <h5 class="card-title">{{selectedProduct[0].productType}}</h5>
-                <h5 *ngIf="!selectedProduct[0].soldOut && !selectedProduct[0].arrivingSoon" class="card-title">
-                    <span [ngClass]="selectedProduct[0].afterDiscountPrice > 0 ? 'strikeThrough': 'priceText'">{{selectedProduct[0].price | currency:'INR'}}</span>
-                    <span class="priceText" *ngIf="selectedProduct[0].afterDiscountPrice > 0">{{selectedProduct[0].afterDiscountPrice | currency:'INR'}}</span>
-                </h5>
                 <h4 *ngIf="selectedProduct[0].soldOut" class="card-title soldOutText"> Sold Out </h4>
                 <br>
                 <h5>{{selectedProduct[0].productDesc}}</h5>

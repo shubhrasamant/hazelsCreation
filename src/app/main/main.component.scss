@@ -86,70 +86,12 @@
 
 .shopLayout {
     display: grid;
-    grid-template-columns: 240px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     align-items: start;
     gap: 24px;
     max-width: 1200px;
     margin: 0 auto;
     padding: 8px 24px 34px;
-}
-
-.filterPanel {
-    position: sticky;
-    top: 126px;
-    border: 1px solid rgba(91, 64, 51, 0.12);
-    border-radius: 8px;
-    background: rgba(255, 253, 249, 0.96);
-    box-shadow: 0 14px 34px rgba(52, 40, 34, 0.08);
-    padding: 18px;
-}
-
-.filterHeader {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 14px;
-
-    h2 {
-        color: #2c211d;
-        font-size: 16px;
-        font-weight: 900;
-        margin: 0;
-    }
-
-    button {
-        border: 0;
-        background: transparent;
-        color: #a04f3e;
-        font-size: 13px;
-        font-weight: 900;
-        padding: 0;
-    }
-}
-
-.priceOption {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 38px;
-    border-radius: 6px;
-    color: #5b4033;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 700;
-    margin: 0;
-    padding: 8px;
-    transition: background-color 160ms ease, color 160ms ease;
-
-    &:hover {
-        background: #f6efe7;
-        color: #a04f3e;
-    }
-
-    input {
-        accent-color: #a04f3e;
-    }
 }
 
 .productsContent {
@@ -296,16 +238,6 @@
         padding: 0 12px 28px;
     }
 
-    .filterPanel {
-        position: static;
-        padding: 14px;
-    }
-
-    .priceOption {
-        display: inline-flex;
-        margin-right: 6px;
-    }
-
     .productsContent {
         padding: 0;
 
@@ -328,12 +260,4 @@
         grid-template-columns: 1fr;
     }
 
-    .filterPanel {
-        position: static;
-    }
-
-    .priceOption {
-        display: inline-flex;
-        margin-right: 8px;
-    }
 }
