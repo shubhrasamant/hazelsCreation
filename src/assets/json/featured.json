@@ -11,7 +11,7 @@
   },
   {
     "id": 2,
-    "productName": "Meditating Buddha Lippan Wall Hanging",
+    "productName": "Meditating Buddha Wall Hanging",
     "productImg": "meditatingBuddha",
     "productType": "Lippan Art",
     "productDesc": "Bring a sense of peace, mindfulness and artistic beauty into your space with this beautifully handcrafted meditating Buddha wall art. Designed in vibrant orange and white tones, the artwork features intricate hand-embellished detailing with tiny mirror accents and a beautifully textured decorative headpiece. Every element is carefully handcrafted to create a unique piece that adds warmth and character to your home. Perfect for your meditation corner, living room, bedroom, yoga space or creative studio, this piece also makes a thoughtful gift for someone who loves spirituality, mindfulness and handmade décor.",
@@ -21,7 +21,40 @@
     "arrivingSoon": false
   },
   {
-    "id": 15,
+    "id": 3,
+    "productName": "Om Wall Décor",
+    "productImg": "sacredOm10",
+    "productType": "Lippan Art",
+    "productDesc": "Bring a touch of spirituality, elegance and traditional Indian artistry into your home with this beautifully handcrafted 10-inch Lippan Art Om wall décor. Featuring a vibrant Om symbol, intricate mirror work, raised detailing and hand-painted elements, every piece is carefully crafted to add a serene and artistic charm to your space.",
+    "category": "mdf,wallhanging",
+    "specifications": "✨ Handcrafted with love, 🪷 Traditional Lippan art with a modern touch, 🪞 Intricate mirror detailing, 📏 Size: 10 inches, 🏡 Perfect for your pooja room | living room | entrance or meditation space, 🎁 A beautiful choice for housewarming | festive gifting and spiritual occasions",
+    "soldOut": false,
+    "arrivingSoon": false
+  },
+  {
+    "id": 4,
+    "productName": "Ganesha on Divine Leaf",
+    "productImg": "ganeshaOnLeaf",
+    "productType": "Lippan Art",
+    "productDesc": "Bring home the divine charm of Lord Ganesha with this handcrafted Lippan Art piece. 🧡✨ Made on an MDF base with intricate clay work, vibrant colours, mirror detailing and traditional elements, this unique piece adds a beautiful spiritual touch to your home décor.",
+    "category": "mdf,wallhanging",
+    "specifications": "✨ Beautiful handcrafted MDF wall décor, 🌿 Handmade with love, 🪔 Perfect for home décor | pooja space & gifting, 🎨 Each piece is carefully handcrafted and unique",
+    "soldOut": false,
+    "arrivingSoon": false
+  },
+  {
+    "id": 5,
+    "productName": "Emerald Lotus | 12'",
+    "productImg": "emeraldLotus",
+    "productType": "Lippan Art",
+    "productDesc": "A handcrafted celebration of nature, tradition and serenity. 💚 This 12-inch MDF Lippan artwork features a vibrant Pink lotus at its centre, surrounded by intricate layers of deep emerald green, soft mint accents, mirror work and delicate dot detailing.",
+    "category": "mdf,wallhanging",
+    "specifications": "✨ Handmade with love, ✨ Intricate mirror & Lippan work, ✨ 12-inch MDF base, ✨ Perfect for living rooms  pooja spaces | entryways or as a thoughtful handmade gift",
+    "soldOut": false,
+    "arrivingSoon": false
+  },
+  {
+    "id": 6,
     "productName": "WildLife Sunset",
     "productImg": "wildlifeScenery",
     "productType": "Canvas Art",
@@ -32,7 +65,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 18,
+    "id": 7,
     "productName": "Live The Life You Love",
     "productImg": "liveLifeYouLove",
     "productType": "Canvas Art",
@@ -43,7 +76,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 19,
+    "id": 8,
     "productName": "Traditional Indian Women",
     "productImg": "traditionalLady",
     "productType": "Desk Canvas Art",
@@ -54,7 +87,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 26,
+    "id": 9,
     "productName": "Shine like a star",
     "productImg": "ShineLikeAStar",
     "productType": "Desk Canvas Art",
@@ -65,7 +98,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 30,
+    "id": 10,
     "productName": "Best Is Yet To Come",
     "productImg": "bestIsYetToCome",
     "productType": "Canvas Art",
@@ -76,7 +109,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 35,
+    "id": 11,
     "productName": "🥰 Love is forever 🥰",
     "productImg": "loveIsForeverBottleArt",
     "productType": "Bottle Art",
@@ -87,7 +120,7 @@
     "arrivingSoon": true
   },
   {
-    "id": 40,
+    "id": 12,
     "productName": "Butterfly and Lamp Art",
     "productImg": "butterfly&Lamp",
     "productType": "Canvas Art",
@@ -98,7 +131,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 41,
+    "id": 13,
     "productName": "Beautiful Butterfly",
     "productImg": "butterfly",
     "productType": "Canvas Art",
@@ -109,7 +142,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 44,
+    "id": 14,
     "productName": "Color up your life 🎨",
     "productImg": "colorUpUrLife",
     "productType": "Canvas Art",
@@ -120,7 +153,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 45,
+    "id": 15,
     "productName": "Ganesha Toran/Wall Hanging",
     "productImg": "ganeshaToran",
     "productType": "Add On",
@@ -131,7 +164,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 47,
+    "id": 16,
     "productName": "Sea shells🐚 and jute rope bottle",
     "productImg": "shellBottleArt",
     "productType": "Bottle Art",
@@ -142,7 +175,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 49,
+    "id": 17,
     "productName": "The Serenity🌤️☀️🌊🌞",
     "productImg": "SunsetBoat",
     "productType": "Desk Canvas Art",
@@ -153,7 +186,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 57,
+    "id": 18,
     "productName": "Living Close To Nature",
     "productImg": "metallicTree",
     "productType": "Canvas Art",
@@ -164,7 +197,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 58,
+    "id": 19,
     "productName": "Roses",
     "productImg": "roses",
     "productType": "Canvas Art",
@@ -175,7 +208,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 59,
+    "id": 20,
     "productName": "Promise Of A New Dawn",
     "productImg": "promiseOfANewDawn",
     "productType": "Canvas Art",
@@ -186,7 +219,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 66,
+    "id": 21,
     "productName": "Heart Shape Wall Hanging",
     "productImg": "heartShapeWallHanging",
     "productType": "Home Decor",
@@ -197,18 +230,7 @@
     "arrivingSoon": false
   },
   {
-    "id": 67,
-    "productName": "Aesthetic Rope Wooden Planks",
-    "productImg": "ropeWoodenPlanks",
-    "productType": "Home Decor",
-    "productDesc": "This handmade wooden planks wall hanging is a perfect one for any wall, corner and also for entrance of your 🏡. Perfect for kids 👦👧room also.",
-    "category": "addons,wallhanging",
-    "specifications": "*High quality wooden planks: 3*12, *Chalk paints used, *Wooden embellishments (bird & Tree), *Can be customised with regards to colour and words, *Thick good quality rope, *Ready to hang product, Product is varnished, Quality guaranteed 💯",
-    "soldOut": false,
-    "arrivingSoon": false
-  },
-  {
-    "id": 68,
+    "id": 22,
     "productName": "Elegant Entrance Decor",
     "productImg": "elegantEntranceDecor",
     "productType": "Home Decor",
@@ -217,5 +239,16 @@
     "specifications": "*Round mdf base size: base size 10' | thickness 4mm | top layer 8' | thickness 2.5mm, *Beautiful handmade flowers bunch, *Wooden alphabets (welcome), *Center flowers are from transfer me sheet with crystal half cut diamonds, *Beads and feathers to enhance the beauty of this decor, *Chalk paints used, Ready to hang product, Product is varnished, Quality guaranteed 💯",
     "soldOut": false,
     "arrivingSoon": true
+  },
+  {
+    "id": 23,
+    "productName": "Lippan Mirror Wall Hanging",
+    "productImg": "lavendarLippan",
+    "productType": "Lippan Art",
+    "productDesc": "Bring home the timeless beauty of handcrafted Lippan art in soothing pastel hues. This elegant set of three 8-inch MDF mirror artworks is lovingly handmade with intricate mirror work and detailed dot painting, making it a perfect addition to modern as well as traditional interiors. The harmonious shades of Mauve, Lavender, and Pastel Purple create a calm, sophisticated look that beautifully complements living rooms, bedrooms, entryways, and festive décor.",
+    "category": "mdf,wallhanging",
+    "specifications": "* Size: 8 inches each, * Material: Premium MDF, * Handmade with Lippan clay mirrors & acrylic colors, * Colours: Mauve & Lavender & Pastel Purple, * Lightweight and ready to hang, * Ideal for home décor | gifting | housewarming | weddings & festive occasions",
+    "soldOut": false,
+    "arrivingSoon": false
   }
 ]

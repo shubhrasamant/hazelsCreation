@@ -94,39 +94,29 @@
         position: static;
 
         .container-fluid {
-            padding: 10px 14px;
+            padding: 8px 12px;
         }
 
         .row {
-            margin-right: 0;
-            margin-left: 0;
+            margin-right: -6px;
+            margin-left: -6px;
         }
 
         .header-brand-col,
         .header-contact-col {
-            padding-right: 0;
-            padding-left: 0;
-        }
-
-        .header-brand-col {
-            flex: 0 0 100%;
-            max-width: 100%;
-        }
-
-        .header-contact-col {
-            flex: 0 0 100%;
-            max-width: 100%;
+            padding-right: 6px;
+            padding-left: 6px;
         }
 
         .navbar-brand {
             width: 100%;
             justify-content: flex-start;
             text-align: left;
-            gap: 10px;
+            gap: 8px;
 
             img {
-                width: 54px;
-                height: 54px;
+                width: 50px;
+                height: 50px;
                 flex: 0 0 auto;
             }
         }
@@ -135,33 +125,46 @@
             min-width: 0;
 
             strong {
-                font-size: 20px;
-                line-height: 1.1;
+                font-size: 17px;
+                line-height: 1.05;
             }
 
             small {
-                max-width: none;
-                font-size: 11px;
-                line-height: 1.25;
+                display: none;
             }
         }
 
         .contactUs {
-            justify-content: flex-start;
-            text-align: left;
-            gap: 6px 10px;
-            margin-top: 8px;
-            font-size: 12px;
+            justify-content: flex-end;
+            text-align: right;
+            gap: 6px 8px;
+            margin-top: 0;
+            font-size: 0;
+            line-height: 1;
 
             + .contactUs {
-                margin-top: 4px;
-                font-size: 12px;
+                display: none;
             }
         }
 
+        .phoneText,
         .socialText {
-            display: flex;
-            width: 100%;
+            font-size: 0;
+        }
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: #fff6ef;
+            border: 1px solid rgba(160, 79, 62, 0.18);
+        }
+
+        i {
+            font-size: 17px;
         }
     }
 }
